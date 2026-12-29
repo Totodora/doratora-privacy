@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Steam2Deck — Product Info &amp; Support / 製品案内・サポート</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --surface: #f1f5f9;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --accent: #287963;
+      --accent-soft: #e6f4ef;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --surface: #0f172a;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #334155;
+        --accent: #36a285;
+        --accent-soft: #16332c;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", "Yu Gothic UI", -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    main {
+      max-width: 820px;
+      margin: 40px auto;
+      padding: 32px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 1.75rem;
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 12px;
+    }
+    h2 {
+      margin-top: 32px;
+      font-size: 1.3rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    h3 {
+      margin-top: 20px;
+      font-size: 1.05rem;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 20px;
+    }
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 20px 0 28px;
+    }
+    .nav a {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 6px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      border: 1px solid var(--border);
+    }
+    .nav a:hover {
+      opacity: 0.85;
+    }
+    .box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin: 14px 0;
+    }
+    ul {
+      padding-left: 1.4rem;
+    }
+    hr {
+      border: 0;
+      border-top: 1px solid var(--border);
+      margin: 36px 0;
+    }
+    a {
+      color: var(--accent);
+    }
+    code {
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Steam2Deck — Product Info &amp; Support / 製品案内・サポート</h1>
+    <div class="meta">
+      <div><strong>Application Name / アプリ名:</strong> Steam2Deck -Steamライブラリ連携 for Stream Deck</div>
+      <div><strong>Publisher / 提供者:</strong> DoraTora</div>
+      <div><strong>Platform / 対応環境:</strong> Windows 10 (Version 2004 or later / バージョン 2004 以降) / Windows 11 (64-bit)</div>
+      <div><strong>Last Updated / 最終更新日:</strong> 2026-12-30</div>
+    </div>
+
+    <nav class="nav" aria-label="Quick Links">
+      <a href="#ja">日本語（Japanese）</a>
+      <a href="#en">English</a>
+      <a href="./steam2deck.html">Privacy Policy / プライバシーポリシー</a>
+      <a href="https://github.com/Totodora/doratora-privacy/issues" target="_blank" rel="noopener noreferrer">Support / お問い合わせ (GitHub Issues)</a>
+    </nav>
+
+    <h2 id="ja">日本語（Japanese）</h2>
+
+    <h3>1. 製品概要</h3>
+    <p>
+      <strong>Steam2Deck</strong> は、Windows PC にインストールされている Steam ゲームを自動検出し、指定した Elgato Stream Deck プロファイルへ一括登録・管理するためのデスクトップ補助ツールと専用プラグインです。
+    </p>
+
+    <h3>2. 主な機能</h3>
+    <ul>
+      <li>インストール済み Steam ゲームの自動検出、検索、一括選択および新規発見（<code>new</code>）表示</li>
+      <li>既存 Stream Deck プロファイルの ID・名前・デバイス情報を維持したままの安全な再構成（更新前の自動バックアップと異常時の自動復旧に対応）</li>
+      <li>独立した空プロファイルの新規作成、および戻り先プロファイルへの移動キー自動追加</li>
+      <li>Stream Deck キー上からの並び替え（最近順／更新順／ジャンル）をアプリ再起動なしで即時切替</li>
+      <li>ゲームキーの表示カスタマイズ（文字色・背景色パレット、透明度、文字位置・サイズ、アイコン表示方法のライブプレビュー確認）</li>
+      <li>日本語／英語の 2 言語対応（OS 言語に自動追従、設定画面から手動切替可能）</li>
+      <li>専用 Stream Deck プラグインをアプリ本体に同梱し、起動時に導入状態とバージョンを自動確認</li>
+    </ul>
+
+    <h3>3. 動作環境・対象範囲</h3>
+    <div class="box">
+      <ul>
+        <li><strong>OS:</strong> Windows 10 バージョン 2004（Build 19041）以降 / Windows 11（64-bit / x64）</li>
+        <li><strong>必須ソフト:</strong> Steam、Elgato Stream Deck アプリ（バージョン 7.1〜8.x）</li>
+        <li><strong>対応デバイス／形式:</strong> Elgato Stream Deck（6キー Mini / 15キー Original・MK.2 / 32キー XL）／ ProfilesV3 Version 3.0</li>
+      </ul>
+    </div>
+
+    <h3>4. プライバシーと安全性</h3>
+    <p>
+      本アプリは完全ローカルで動作し、Steam のパスワード・API キー・個人情報・テレメトリの収集や外部送信は一切行いません。詳細は
+      <a href="./steam2deck.html">プライバシーポリシー</a>
+      をご確認ください。
+    </p>
+
+    <h3>5. サポート・お問い合わせ</h3>
+    <p>
+      不具合報告・ご質問・ご要望は、Microsoft Store 製品ページのサポート連絡先、または
+      <a href="https://github.com/Totodora/doratora-privacy/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a>
+      よりご連絡ください。
+    </p>
+
+    <hr />
+
+    <h2 id="en">English</h2>
+
+    <h3>1. Overview</h3>
+    <p>
+      <strong>Steam2Deck</strong> is a local Windows desktop companion utility and bundled Elgato Stream Deck plugin that scans your installed Steam games and batch-registers them into an Elgato Stream Deck profile with customizable visuals and instant on-device sorting.
+    </p>
+
+    <h3>2. Key Features</h3>
+    <ul>
+      <li>Automatic local scan of installed Steam games with search, bulk selection, and <code>new</code> discovery badges</li>
+      <li>Safe profile updates that preserve profile ID, name, and device metadata, with automatic pre-write backup and rollback recovery</li>
+      <li>Create new empty target profiles and automatically add a navigation key to your return destination profile</li>
+      <li>Instant on-device sorting (Recent, Updated, Genre) directly from Stream Deck keys without restarting the app</li>
+      <li>Real-time key appearance preview (text/background color palettes, transparency, font size, text position, and icon layout modes)</li>
+      <li>Full English and Japanese localization (follows Windows display language automatically, with manual switching in Settings)</li>
+      <li>Bundled Elgato Stream Deck plugin (<code>com.doratora.steam2deck</code>) with automatic startup version and integrity verification</li>
+    </ul>
+
+    <h3>3. System Requirements &amp; Supported Scope</h3>
+    <div class="box">
+      <ul>
+        <li><strong>OS:</strong> Windows 10 version 2004 (Build 19041) or later / Windows 11 (64-bit x64)</li>
+        <li><strong>Required Software:</strong> Steam and Elgato Stream Deck software (v7.1–8.x)</li>
+        <li><strong>Supported Hardware &amp; Format:</strong> Elgato Stream Deck (6-key Mini / 15-key Original &amp; MK.2 / 32-key XL) / ProfilesV3 Version 3.0</li>
+      </ul>
+    </div>
+
+    <h3>4. Privacy &amp; Local Interoperability</h3>
+    <p>
+      Steam2Deck runs 100% locally with standard user privileges and never collects or transmits personal data, Steam credentials, API keys, or telemetry. To interoperate with the external Elgato Stream Deck software and its plugin, the app accesses only local Steam metadata, the user-selected profile under <code>%APPDATA%\Elgato\StreamDeck\ProfilesV3</code>, and its own local data folder under <code>%LOCALAPPDATA%\DoraTora\Steam2Deck</code>. See our
+      <a href="./steam2deck.html">Privacy Policy</a>
+      for full details.
+    </p>
+
+    <h3>5. Support &amp; Contact</h3>
+    <p>
+      For bug reports, questions, or feedback, please contact us via the Microsoft Store product page or open an issue on
+      <a href="https://github.com/Totodora/doratora-privacy/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a>.
+    </p>
+  </main>
+</body>
+</html>
